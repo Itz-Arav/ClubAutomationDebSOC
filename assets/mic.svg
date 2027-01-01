@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 438 192" fill="none">
+<defs>
+ <pattern id="dot" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.05" fill="#101c37"/></pattern>
+ <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".76" fill="#ebe8d8"/></pattern>
+ <pattern id="hatch" width="3" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M1 0V6" stroke="#111c35" stroke-width="1.15"/></pattern>
+ <path id="rib" d="M-43 0 Q-39 -6 -12 -7 L7 -7 Q26 -7 36 -1 L36 5 Q22 0 6 0 L-10 0 Q-33 0 -43 6Z" fill="#fff6dc" stroke="#111c35" stroke-width="1.3"/>
+ <path id="vent" d="M-4 0Q-4 3 0 3T4 0V-25Q4 -31 0 -31T-4 -25Z" fill="#111c35"/>
+</defs>
+<g stroke="#79a0ff" opacity=".65" stroke-width="1.1">
+ <circle cx="266" cy="116" r="164"/><circle cx="266" cy="116" r="146"/><circle cx="266" cy="116" r="131"/>
+</g>
+<circle cx="266" cy="116" r="111" fill="#ffcf48"/>
+<path d="M154 120A112 112 0 0 0 364 170L402 200H115Z" fill="url(#dot)" opacity=".8"/>
+<g fill="#fff8e7"><path d="M150 12l44 46-54-37zM188 0l16 40L178 0zM120 58l58 17-60-6zM345 69l60-32 4 12zM355 85l70-5-2 11zM340 49l28-34 10 5z"/></g>
+<g transform="translate(265 90) rotate(21)" stroke="#111c35" stroke-width="3" stroke-linejoin="round">
+ <path d="M-12 77h24v100h-24z" fill="#111c35"/><path d="M-8 77h9v100h-9z" fill="#fff6dc"/>
+ <path d="M-19 80h38v20h-38z" fill="#fff6dc"/><path d="M-16 91h32v8h-32z" fill="url(#hatch)"/>
+ <path d="M-66 -1h16v32a50 39 0 0 0 100 0V-1h16v33a66 54 0 0 1-132 0z" fill="#111c35"/>
+ <path d="M-66 -1h10v31a59 47 0 0 0 118 0V-1h6v32a67 53 0 0 1-134 0Z" fill="#fff6dc"/>
+ <rect x="-57" y="-12" width="115" height="24" rx="7" fill="#111c35"/>
+ <rect x="-49" y="-77" width="98" height="138" rx="35" fill="#111c35" stroke-width="5"/>
+ <rect x="-48" y="-77" width="90" height="137" rx="34" fill="#fff6dc"/>
+ <path d="M-48 -32v-10q1-32 35-34h17q29 1 35 25l1 14zM-47 20h86q-4 41-40 40h-12q-32 0-34-40Z" fill="url(#hatch)" stroke="none"/>
+ <path d="M-47 -35Q-45-60-13-60H7Q34-60 40-38L40 22Q37 45 9 45H-15Q-42 45-47 24Z" fill="#111c35"/>
+ <path d="M-44 -35H37V29H-44Z" fill="url(#mesh)" stroke="none"/>
+ <g stroke-width="1"><use xlink:href="#vent" x="-26" y="-36"/><use xlink:href="#vent" x="-12" y="-40"/><use xlink:href="#vent" x="2" y="-40"/><use xlink:href="#vent" x="16" y="-37"/></g>
+ <use xlink:href="#rib" y="-37"/><use xlink:href="#rib" y="-24"/><use xlink:href="#rib" y="-11"/><use xlink:href="#rib" y="2"/><use xlink:href="#rib" y="15"/><use xlink:href="#rib" y="28"/>
+ <path d="M-13 -47H2V41H-13Z" fill="#fff6dc" stroke-width="2"/><path d="M-10 -45H-6V40H-10Z" fill="url(#hatch)" stroke="none"/>
+ <rect x="-17" y="-14" width="23" height="27" rx="5" fill="#111c35" stroke="#fff6dc" stroke-width="2"/>
+ <path d="M-11-6h5v8l-5 4 2-5h-2zM-4-6h5v8l-5 4 2-5h-2z" fill="#fff6dc" stroke="none"/>
+ <g fill="#fff6dc"><rect x="-71" y="-13" width="16" height="26" rx="3"/><rect x="56" y="-13" width="16" height="26" rx="3"/></g>
+ <path d="M-67-8V9M-62-8V9M61-8V9M66-8V9" stroke-width="2"/>
+</g></svg>
